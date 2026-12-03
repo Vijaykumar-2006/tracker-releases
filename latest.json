@@ -1,13 +1,13 @@
 {
-  "version": "1.21.0",
-  "notes": "Recurring payments' bank SMS/notifications are set aside as already added (Undo / Categorise). One payment from SMS + app notification is recorded once. Split payments with friends; their paying back is matched by short names.",
-  "publishedAt": "2026-12-03T07:05:14.009Z",
+  "version": "1.22.0",
+  "notes": "Budget suggestions in Insights. Search in plain words, e.g. 'petrol last month over 500'. Budget month can start on salary day (Settings > Budget). Year in review (Insights > sparkle icon).",
+  "publishedAt": "2026-12-03T07:34:20.054Z",
   "android": {
-    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.21.0/Tracker-1.21.0.apk",
-    "sha256": "47bfcbdb96c58ec600a8989eb68a1fa9466adade6627748f345bed41a8c3ea48"
+    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.22.0/Tracker-1.22.0.apk",
+    "sha256": "85647eaf7d0556e94bf64fc76b82c9b07310e27edebbfbbf55397f364c0367a3"
   },
   "windows": {
-    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.21.0/Tracker-Setup-1.21.0.exe",
-    "sha256": "65368f59b11c2e785bb92b6213a77522e7fb0f06b3b7c053e57fd1afe5e37fce"
+    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.22.0/Tracker-Setup-1.22.0.exe",
+    "sha256": "7132eab44d28755b83c4d33984536263cff09b30b134574cbaf6a84a5d858e9d"
   }
 }
