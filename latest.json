@@ -1,13 +1,13 @@
 {
-  "version": "1.20.0",
-  "notes": "Reminder buttons (Done, Snooze, Tomorrow) work without opening Tracker. Bank SMS notifications clear once filed. Loans paid back are recognised more often.",
-  "publishedAt": "2026-11-04T14:19:07.608Z",
+  "version": "1.21.0",
+  "notes": "Recurring payments' bank SMS/notifications are set aside as already added (Undo / Categorise). One payment from SMS + app notification is recorded once. Split payments with friends; their paying back is matched by short names.",
+  "publishedAt": "2026-12-03T07:05:14.009Z",
   "android": {
-    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.20.0/Tracker-1.20.0.apk",
-    "sha256": "dcbf58ebf77648e3be459015cfed2fbd4847cc5022f62f7bd37e370877c71fd8"
+    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.21.0/Tracker-1.21.0.apk",
+    "sha256": "47bfcbdb96c58ec600a8989eb68a1fa9466adade6627748f345bed41a8c3ea48"
   },
   "windows": {
-    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.20.0/Tracker-Setup-1.20.0.exe",
-    "sha256": "278c68cd4a01363b92bba0209a45f3ed7e72dddcf4c5c7f0207e5cb96c0bca2c"
+    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.21.0/Tracker-Setup-1.21.0.exe",
+    "sha256": "65368f59b11c2e785bb92b6213a77522e7fb0f06b3b7c053e57fd1afe5e37fce"
   }
 }
