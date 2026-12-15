@@ -1,13 +1,13 @@
 {
-  "version": "1.24.0",
-  "notes": "Auto-book WeWork desk near office · Task reminders fixed on Android",
-  "publishedAt": "2026-12-15T07:50:16.303Z",
+  "version": "1.24.1",
+  "notes": "Lock-screen card near office · Pop-up before booking · Back to your app after",
+  "publishedAt": "2026-12-15T08:23:56.135Z",
   "android": {
-    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.24.0/Tracker-1.24.0.apk",
-    "sha256": "d8d86603e7ac76b310ba430eb2a290a2ae5354c3aa4a544e34e9c996f6874e9c"
+    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.24.1/Tracker-1.24.1.apk",
+    "sha256": "464e00f5ae399e237e9572ca37f8160c6160d8b20cd03bc772006d78d4d75c62"
   },
   "windows": {
-    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.24.0/Tracker-Setup-1.24.0.exe",
-    "sha256": "73b8db26e9c6e09dd6ab3f023c942a59f9d0a23d5b1ee5443c66126347b949b8"
+    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.24.1/Tracker-Setup-1.24.1.exe",
+    "sha256": "4a3ebd1ab24f3e5d18bd564390a5d4bf20f3d5e2dc476509a796c1101f2b6c7f"
   }
 }
