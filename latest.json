@@ -1,13 +1,13 @@
 {
-  "version": "1.23.0",
-  "notes": "Book WeWork desk reminder, weekdays 10 AM · Tasks can open an app",
-  "publishedAt": "2026-12-15T06:49:21.919Z",
+  "version": "1.24.0",
+  "notes": "Auto-book WeWork desk near office · Task reminders fixed on Android",
+  "publishedAt": "2026-12-15T07:50:16.303Z",
   "android": {
-    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.23.0/Tracker-1.23.0.apk",
-    "sha256": "021210dff48c7928163bb4cd3ae5861b39edf0ebae6765b324c213d9d5e1c1a0"
+    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.24.0/Tracker-1.24.0.apk",
+    "sha256": "d8d86603e7ac76b310ba430eb2a290a2ae5354c3aa4a544e34e9c996f6874e9c"
   },
   "windows": {
-    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.23.0/Tracker-Setup-1.23.0.exe",
-    "sha256": "757cf3b917463c20fd3d6d7c369dd035d1f88cdba36d0b21c7cf1ed4285c0668"
+    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.24.0/Tracker-Setup-1.24.0.exe",
+    "sha256": "73b8db26e9c6e09dd6ab3f023c942a59f9d0a23d5b1ee5443c66126347b949b8"
   }
 }
