@@ -1,13 +1,13 @@
 {
-  "version": "1.24.3",
-  "notes": "Desk booking: finds you sooner when you arrive by cab",
-  "publishedAt": "2026-12-16T06:04:59.155Z",
+  "version": "1.24.4",
+  "notes": "Desk booking: 10:30-12, within 2 km, checked every 2 minutes",
+  "publishedAt": "2026-12-16T06:19:09.830Z",
   "android": {
-    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.24.3/Tracker-1.24.3.apk",
-    "sha256": "1e55e7fb60617f3c30b556bdb641a24bb7229df67f672f360321c5f2e8223c06"
+    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.24.4/Tracker-1.24.4.apk",
+    "sha256": "425d3b64a84280379409917b16aeecb0f71cb3c0d30ac5ad30ed35ee18983600"
   },
   "windows": {
-    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.24.3/Tracker-Setup-1.24.3.exe",
-    "sha256": "9df1e19f0caaf6f127ae7a4dfa3984f0c25e6bb7c4604a011b04e919b60994c5"
+    "url": "https://github.com/Vijaykumar-2006/tracker-releases/releases/download/v1.24.4/Tracker-Setup-1.24.4.exe",
+    "sha256": "c6d26a64c1d6902a8f39d048708504eba72b583cfab4ba1f37cca41901935d1f"
   }
 }
